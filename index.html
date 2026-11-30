@@ -192,3 +192,5 @@
 <script>document.addEventListener('DOMContentLoaded',()=>{let l=document.querySelector('label[for="v-audit"]');if(l)l.textContent='REPORTE CADENA'});</script>
 
 <style>#v-audit:checked~#supplyReport{display:block}</style>
+
+<style>#supplyReport>input[type=radio],#supplyReport>input[type=checkbox]{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}#supplyReport .rp-flow{grid-template-columns:repeat(13,minmax(75px,1fr))}@media(max-width:900px){#supplyReport .rp-flow{grid-template-columns:repeat(13,120px)}}</style>
